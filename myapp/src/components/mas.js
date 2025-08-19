@@ -253,6 +253,4 @@ export function createContactModal() {
 }
 
 // Puedes llamarlo desde un botón o evento
-function tuFuncion() {
-  createContactModal();
-}
+

@@ -1,6 +1,6 @@
 import React from "react";
 import "./Productos.css";
-import { createContactModal, productosTelefonia, productosComputo } from "./mas.js";
+import { productosTelefonia, productosComputo } from "./mas.js";
 
 function ProductosCard() {
   return (
