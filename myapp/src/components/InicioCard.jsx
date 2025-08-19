@@ -15,7 +15,6 @@ import implementos_celular from "./Imagenes/implementos_celular.avif";
 
 
 //Blogs
-import BlogsCard from "./BlogsCard";
 import { initCarousel } from "./carrusel";
 
 function InicioCard({ setActivePage }) {

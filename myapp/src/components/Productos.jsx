@@ -1,6 +1,5 @@
 import React from "react";
 import "./Productos.css";
-import llamar from "./Imagenes/aplicacion.png"
 import { createContactModal, productosTelefonia, productosComputo } from "./mas.js";
 
 function ProductosCard() {
